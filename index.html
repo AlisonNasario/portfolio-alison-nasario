@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alison Nasario | Geotecnologias & Desenvolvimento Web</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="cabecalho">
+    <div class="container nav-wrapper">
+      <div class="logo">Alison<span>.TADS</span></div>
+      <nav aria-label="Navegação Principal">
+        <ul class="menu">
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#experiencias">Experiência</a></li>
+          <li><a href="#formacao">Formação</a></li>
+          <li><a href="#habilidades">Skills</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+      <button id="btn-tema" class="btn-icone" aria-label="Alternar tema claro/escuro" title="Alternar Tema">
+        ☀️
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section id="sobre" class="hero container">
+      <div class="hero-conteudo">
+        <span class="badge">Geógrafo • Mestrando UFES • Estudante TADS (IFES)</span>
+        <h1>Alison Nasario de Araujo</h1>
+        <p class="resumo">
+          Profissional de <strong>Geotecnologias e Geoprocessamento</strong> com experiência em análise espacial,
+          Sistemas de Informações Geográficas (SIG), produção cartográfica e gestão de dados geográficos.
+          Atualmente unindo o universo geoespacial ao <strong>Desenvolvimento de Sistemas</strong> para construir soluções Web GIS.
+        </p>
+        <div class="hero-acoes">
+          <a href="https://canva.link/gimtvi1cvogt493" target="_blank" rel="noopener noreferrer" class="btn btn-primario">
+            🗺️ Ver Portfólio de Mapas
+          </a>
+          <a href="#contato" class="btn btn-secundario">Entrar em Contato</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="experiencias" class="secao container">
+      <div class="secao-topo">
+        <h2>Experiência Profissional</h2>
+        <div class="filtros" role="group" aria-label="Filtrar experiências">
+          <button class="btn-filtro ativo" data-filtro="todos">Todas</button>
+          <button class="btn-filtro" data-filtro="pesquisa">Pesquisa & Inovação</button>
+          <button class="btn-filtro" data-filtro="mercado">Mercado & Infraestrutura</button>
+        </div>
+      </div>
+
+      <div class="grid-cards" id="lista-experiencias">
+        <article class="card" data-categoria="pesquisa">
+          <span class="periodo">2025 – 11/2026</span>
+          <h3>Bolsista de Pós-Graduação (Projeto IntegraCAR)</h3>
+          <p class="empresa">IFES / GOVES / SEGER / IDAF</p>
+          <ul>
+            <li>Aplicação prática de geotecnologias voltadas ao Cadastro Ambiental Rural (CAR).</li>
+            <li>Desenvolvimento de metodologias inovadoras e integração entre academia e órgãos públicos.</li>
+          </ul>
+        </article>
+
+        <article class="card" data-categoria="pesquisa">
+          <span class="periodo">2024 – 2025</span>
+          <h3>Bolsista – Cidades Inteligentes</h3>
+          <p class="empresa">Instituto Federal do Espírito Santo (IFES)</p>
+          <ul>
+            <li>Atuação em Sistemas de Informações Geográficas (SIG) e Processamento Digital de Imagens.</li>
+            <li>Criação de layouts cartográficos e estruturação de bases vetoriais e matriciais (Federal, Estadual e Municipal).</li>
+          </ul>
+        </article>
+
+        <article class="card" data-categoria="mercado">
+          <span class="periodo">2023 – 2025</span>
+          <h3>Técnico de Geoprocessamento</h3>
+          <p class="empresa">Consórcio Engeconsult - Engeplus (Contrato CESAN)</p>
+          <ul>
+            <li>Fiscalização de estudos técnicos e análises espaciais para saneamento.</li>
+            <li>Gerenciamento de processos de desapropriação e servidão de áreas.</li>
+          </ul>
+        </article>
+
+        <article class="card" data-categoria="mercado">
+          <span class="periodo">2021 – 2023</span>
+          <h3>Assistente de Geoprocessamento II</h3>
+          <p class="empresa">Ambipar Response Control Environmental Consulting</p>
+          <ul>
+            <li>Elaboração de mapas no ArcGIS Pro e estruturação de bancos de dados geográficos.</li>
+            <li>Desenvolvimento de soluções em ArcGIS Online, Survey123, AppBuilder e Dashboards.</li>
+          </ul>
+        </article>
+
+        <article class="card" data-categoria="mercado">
+          <span class="periodo">2014 – 2020</span>
+          <h3>Auxiliar Técnico em Topografia</h3>
+          <p class="empresa">HF Topografia e Geodésia</p>
+          <ul>
+            <li>Desenhos topográficos em AutoCAD, cálculos de poligonais e geração de curvas de nível.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="formacao" class="secao container">
+      <h2>Formação Acadêmica & Certificações</h2>
+      <div class="grid-duplo">
+        <div class="bloco-lista">
+          <h3>Graduação & Pós-Graduação</h3>
+          <ul class="timeline">
+            <li>
+              <strong>Mestrado em Geografia</strong> (2026 – Em andamento)
+              <span>Universidade Federal do Espírito Santo (UFES)</span>
+            </li>
+            <li>
+              <strong>Tecnologia em Análise e Desenv. de Sistemas (TADS)</strong> (2026 – 1º Período)
+              <span>Instituto Federal do Espírito Santo (IFES)</span>
+            </li>
+            <li>
+              <strong>Pós-Graduação em Georreferenciamento de Imóveis</strong> (2024 – 2025)
+              <span>Instituto Federal do Espírito Santo (IFES)</span>
+            </li>
+            <li>
+              <strong>Pós-Graduação em Geotecnologias e Desenv. de SIG</strong> (2024 – 2025)
+              <span>PUC Minas Virtual</span>
+            </li>
+            <li>
+              <strong>Bacharelado em Geografia</strong> (2020 – 2023)
+              <span>Universidade Estácio de Sá</span>
+            </li>
+            <li>
+              <strong>Técnico em Estradas & Técnico em Geoprocessamento</strong>
+              <span>Instituto Federal do Espírito Santo (IFES)</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="bloco-lista">
+          <h3>Cursos Complementares & Idiomas</h3>
+          <ul class="lista-simples">
+            <li>📌 ArcGIS Experience Builder – Academia GIS / Grupo Imagem</li>
+            <li>📌 PyGEO: Python para Geoprocessamento – ClickGeo</li>
+            <li>📌 Sensoriamento Remoto com Radar – ClickGeo</li>
+            <li>📌 Análise de Dados – Google + Coursera</li>
+            <li>📌 Geoprocessamento com ArcGIS Pro – GEOS Escola</li>
+          </ul>
+
+          <div class="idiomas-box">
+            <h4>Idiomas</h4>
+            <div class="tags">
+              <span class="tag">Português (Nativo)</span>
+              <span class="tag">Inglês (Intermediário B1)</span>
+              <span class="tag">Francês (Básico A2)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="habilidades" class="secao container">
+      <h2>Stack Técnica</h2>
+      <div class="tags-skills">
+        <span class="skill-pill">QGIS</span>
+        <span class="skill-pill">ArcGIS Pro</span>
+        <span class="skill-pill">ArcGIS Online & Dashboards</span>
+        <span class="skill-pill">Survey123 & Experience Builder</span>
+        <span class="skill-pill">AutoCAD Civil 3D</span>
+        <span class="skill-pill">Python aplicado ao WebGIS</span>
+        <span class="skill-pill">HTML5 & CSS3</span>
+        <span class="skill-pill">JavaScript (DOM & Eventos)</span>
+        <span class="skill-pill">Sensoriamento Remoto</span>
+      </div>
+    </section>
+
+    <section id="contato" class="secao container">
+      <div class="contato-wrapper">
+        <div class="contato-info">
+          <h2>Vamos conversar?</h2>
+          <p>Disponível para projetos de geoprocessamento, análises espaciais e soluções Web GIS.</p>
+          <address>
+            <p><strong>E-mail:</strong> <a href="mailto:alison_nasario@hotmail.com">alison_nasario@hotmail.com</a></p>
+            <p><strong>Telefone / WhatsApp:</strong> +55 (27) 98135-6083</p>
+            <p><strong>Localização:</strong> Espírito Santo, Brasil</p>
+          </address>
+        </div>
+
+        <form id="form-contato" class="formulario" novalidate>
+          <div class="campo">
+            <label for="nome">Nome completo *</label>
+            <input type="text" id="nome" name="nome" required minlength="3" placeholder="Digite seu nome">
+          </div>
+
+          <div class="campo">
+            <label for="email">E-mail *</label>
+            <input type="email" id="email" name="email" required placeholder="seuemail@exemplo.com">
+          </div>
+
+          <div class="campo">
+            <label for="assunto">Assunto</label>
+            <select id="assunto" name="assunto">
+              <option value="webgis">Projeto Web GIS / Geoprocessamento</option>
+              <option value="oportunidade">Oportunidade / Parceria</option>
+              <option value="academico">Pesquisa / Colaboração acadêmica</option>
+              <option value="outros">Outros</option>
+            </select>
+          </div>
+
+          <div class="campo">
+            <label for="mensagem">Mensagem *</label>
+            <textarea id="mensagem" name="mensagem" rows="4" required minlength="10" placeholder="Escreva sua mensagem ou proposta..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primario">Enviar Mensagem</button>
+          <p id="feedback-form" class="feedback" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <p>Desenvolvido por Alison Nasario de Araujo • Projeto Front-End (TADS - IFES) • 2026</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
